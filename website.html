@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Voting System</title>
+
+  <style>
+    /* ===== Global Reset ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(120deg, #3b82f6, #9333ea);
+      min-height: 100vh;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* ===== Header ===== */
+    header {
+      width: 100%;
+      text-align: center;
+      padding: 40px 10px;
+      background: rgba(0, 0, 0, 0.2);
+      backdrop-filter: blur(5px);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      letter-spacing: 2px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+
+    /* ===== Main Container ===== */
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+      padding: 50px;
+      width: 90%;
+      max-width: 1200px;
+    }
+
+    /* ===== Blocks (Cards) ===== */
+    .card {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      padding: 30px;
+      text-align: center;
+      transition: all 0.4s ease;
+      cursor: pointer;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .card h2 {
+      font-size: 1.5rem;
+      margin-bottom: 15px;
+    }
+
+    .card p {
+      font-size: 1rem;
+      opacity: 0.9;
+    }
+
+    .btn {
+      margin-top: 15px;
+      display: inline-block;
+      background: #fff;
+      color: #111;
+      padding: 10px 20px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #111;
+      color: #fff;
+    }
+
+    /* ===== Footer ===== */
+    footer {
+      text-align: center;
+      padding: 20px;
+      margin-top: auto;
+      font-size: 0.9rem;
+      opacity: 0.8;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+      .container {
+        padding: 30px 15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- ===== Header ===== -->
+  <header>
+    <h1>🗳️ Online Voting System</h1>
+    <p>Secure • Transparent • Digital</p>
+  </header>
+
+  <!-- ===== Main Blocks ===== -->
+  <div class="container">
+    <div class="card">
+      <h2>Admin Panel</h2>
+      <p>Login as an administrator to manage elections, voters, and candidates.</p>
+      <a href="#" class="btn">Admin Login</a>
+    </div>
+
+    <div class="card">
+      <h2>Voter Login</h2>
+      <p>Access your voter account and cast your vote securely.</p>
+      <a href="#" class="btn">Voter Login</a>
+    </div>
+
+    <div class="card">
+      <h2>Candidate List</h2>
+      <p>View all registered candidates and their election agendas.</p>
+      <a href="#" class="btn">View Candidates</a>
+    </div>
+
+    <div class="card">
+      <h2>Election Results</h2>
+      <p>Check real-time election results and statistics.</p>
+      <a href="#" class="btn">View Results</a>
+    </div>
+
+    <div class="card">
+      <h2>Register as Voter</h2>
+      <p>New user? Register yourself to participate in the voting process.</p>
+      <a href="#" class="btn">Register Now</a>
+    </div>
+  </div>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    © 2025 Team Echo Elite | Online Voting System Project
+  </footer>
+</body>
+</html>
